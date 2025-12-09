@@ -1,0 +1,111 @@
+body {
+    padding: 0;
+    margin: 0;
+    background: #fff0f5;
+}
+a {
+    color: #e91e63;
+}
+a:hover {
+    color: #f44366;
+}
+.navbar {
+    background: #e91e63;
+}
+.nav-link,
+.navbar-brand {
+    color: #faf0e6;
+    cursor: pointer;
+}
+.nav-link {
+    margin-right: 1em !important;
+}
+.nav-link:hover,
+.navbar-brand:hover {
+    color: #fff;
+}
+.navbar-collapse {
+    justify-content: flex-end;
+}
+.header {
+    background-image: url("../images/header-background.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    max-height: 50vh;
+}
+.overlay {
+    position: absolute;
+    min-height: 100%;
+    min-width: 100%;
+    left: 0;
+    top: 0;
+    background: rgba(0, 0, 0, 0.8);
+}
+.description {
+    left: 50%;
+    position: absolute;
+    top: 45%;
+    transform: translate(-50%, -55%);
+    text-align: center;
+}
+.description h1 {
+    color: #e91e63;
+}
+.description p {
+    color: #fff0f5;
+    font-size: 1.3rem;
+    line-height: 1.5;
+}
+.description a {
+    border: 1px solid #e91e63;
+    background: #e91e63;
+    border-radius: 0;
+    color: #fff0f5;
+}
+.description a:hover {
+    border: 1px solid#FFF0F5;
+    background: #fff0f5;
+    color: #000;
+}
+.features {
+    margin: 4em auto;
+    padding: 1em;
+    position: relative;
+}
+.feature-title {
+    color: #333;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.features img {
+    -webkit-box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+    -moz-box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+    box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+    margin-bottom: 16px;
+}
+.features .form-control,
+.features input {
+    border-radius: 0;
+}
+.features .btn {
+    background-color: #e91e63;
+    border: 1px solid #e91e63;
+    color: #fff0f5;
+    margin-top: 20px;
+}
+.features .btn:hover {
+    background-color: #333;
+    border: 1px solid #333;
+}
+.page-footer {
+    background-color: #c2185b;
+    color: #fff0f5;
+    padding: 60px 0 30px;
+}
+.footer-copyright {
+    color: #666;
+    padding: 40px 0;
+}

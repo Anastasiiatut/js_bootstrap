@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Моє портфоліо</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="stylesheet" href="css/bootstrap.min.css" />
+        <link rel="stylesheet" type="text/css" href="css/my.css" />
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-md">
+            <a class="navbar-brand" href="#">Батуєва А.К.</a>
+            <button
+                class="navbar-toggler navbar-dark"
+                type="button"
+                data-
+                toggle="collapse"
+                data-target="#main-navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="main-navigation">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Головна</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#feedback">Форма</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#footer">Контакти</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        <header class="page-header header container-fluid">
+            <div class="overlay"></div>
+            <div class="description">
+                <h1>Привіт на моєму портфоліо!</h1>
+                <p>Тут я розкажу про проєкти, які я реалізувала</p>
+                <a class="btn btn-outline-secondary btn-lg" href="#feedback">
+                    Звʼязатися зі мною
+                </a>
+            </div>
+        </header>
+        <div class="container features">
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-12" id="portfolio">
+                    <h3 class="feature-title">Java/OOP</h3>
+                    <img src="images/java.png" class="img-fluid" />
+                    <p>
+                        В ході курса "Технології програмування на Java" я
+                        реалізувала декілька проєктів використовуючи базові
+                        принципи ООП та мову програмування Java.
+                    </p>
+                    <p>
+                        <a
+                            href="https://github.com/Anastasiiatut/LibraryApp_lab2_java"
+                            >Проєкт "Бібліотека"</a
+                        >
+                    </p>
+                    <p>
+                        <a
+                            href="https://github.com/Anastasiiatut/StudentsApp_lab_5"
+                            >Проєкт "Студенти"</a
+                        >
+                    </p>
+                    <p>
+                        <a
+                            href="https://github.com/Anastasiiatut/WorkerCSVReader_lab2_Java"
+                            >Проєкт "CSV-Парсер працівників"</a
+                        >
+                    </p>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12">
+                    <h3 class="feature-title">Веб-розробка</h3>
+                    <img src="images/web.jpg" class="img-fluid" />
+                    <p>
+                        В ході чисельних курсів по веб-розробці на JavaScript,
+                        CSS, HTML та Python Django я реалізувала декілька
+                        проєктів з веб-сайтами використовуючи дані технології
+                    </p>
+                    <p>
+                        <a
+                            href="https://github.com/Anastasiiatut/Django-project"
+                            >Проєкт "Персональний блоги на Django та Bootstrap"
+                            (GitHub)</a
+                        >
+                    </p>
+                    <p>
+                        <a href="https://anastasiiatut.pythonanywhere.com"
+                            >Проєкт "Персональний блоги на Django та Bootstrap"
+                            (на хостингу Pythonanywhere)</a
+                        >
+                    </p>
+                    <p>
+                        <a href="https://github.com/Anastasiiatut/lab_1_web/"
+                            >Проєкт "Калькулятор"</a
+                        >
+                    </p>
+                    <p>
+                        <a href="https://github.com/Anastasiiatut/lab_2_web/"
+                            >Проєкт "Картки на JS"</a
+                        >
+                    </p>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12" id="feedback">
+                    <h3 class="feature-title">Звʼяжіться зі мною!</h3>
+                    <div class="form-group">
+                        <input
+                            type="text"
+                            class="form-control"
+                            placeholder="Імʼя"
+                            name=""
+                        />
+                    </div>
+                    <div class="form-group">
+                        <input
+                            type="email"
+                            class="form-control"
+                            placeholder="Email"
+                            name="email"
+                        />
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-control" rows="4"></textarea>
+                    </div>
+                    <input
+                        type="submit"
+                        class="btn btn-secondary btn-block"
+                        value="Відправити"
+                        name=""
+                    />
+                </div>
+            </div>
+        </div>
+        <footer class="page-footer" id="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 col-md-8 col-sm-12">
+                        <h6 class="text-uppercase font-weight-bold">
+                            Додаткова інформація
+                        </h6>
+                        <p>
+                            Студентка 3-го курсу факультету математики та
+                            інформатики Чернівецького національного університету
+                            ім. Ю. Федьковича Батуєва Анастасія Костянтинівна.
+                        </p>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12">
+                        <h6 class="text-uppercase font-weight-bold">
+                            Контактні дані
+                        </h6>
+                        <p>
+                            вул. Університетська, 28<br />
+                            м. Чернівці, 58012
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script src="js/jquery-3.7.1.min"></script>
+        <script src="js/bootstrap.min.js"></script>
+        <script src="js/my.js"></script>
+    </body>
+</html>
